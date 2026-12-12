@@ -1,0 +1,4 @@
+Dataset,Total Records,Missing Values,Duplicate Rows,Issues Found,Action Taken
+Sales Transactions,1000,0,0,888 category mismatches,Corrected using Product Catalogue
+Product Catalogue,50,0,0,No major issues,Validated and retained
+Customer Profiles,200,0,0,42 invalid date sequences,Flagged for review
