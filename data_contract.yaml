@@ -1,0 +1,61 @@
+
+contract:
+  name: NYC_Taxi_Data_Contract
+  version: 1.0
+
+  producer: Data Analyst Intern
+  consumer: BI Dashboard
+
+  dataset:
+    name: NYC Taxi Dataset
+    records: 6433
+    columns: 14
+
+  schema:
+    pickup: datetime
+    dropoff: datetime
+    passengers: integer
+    distance: float
+    fare: float
+    tip: float
+    tolls: float
+    total: float
+    color: string
+    payment: string
+    pickup_zone: string
+    dropoff_zone: string
+    pickup_borough: string
+    dropoff_borough: string
+
+  quality_rules:
+    completeness:
+      required: 100
+    passenger_count:
+      minimum: 1
+      maximum: 6
+    fare:
+      minimum: 0
+    payment:
+      allowed_values:
+        - credit card
+        - cash
+    duplicate_records:
+      allowed: 0
+
+  freshness:
+    expected_frequency: daily
+    sla: Not defined
+    requirement: Define ingestion timestamp and freshness SLA
+
+  pii_classification:
+    pickup: Potentially sensitive location data
+    dropoff: Potentially sensitive location data
+    pickup_zone: Location data
+    dropoff_zone: Location data
+    payment: Financial category data
+    other_columns: General operational data
+
+  security:
+    masking: Mask detailed location information in public reports
+    access: Restrict raw location data to authorized users
+    retention: Follow organizational data retention policy
