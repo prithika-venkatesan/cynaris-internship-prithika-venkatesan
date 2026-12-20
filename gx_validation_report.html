@@ -1,0 +1,83 @@
+
+<html>
+<head>
+<title>Great Expectations Validation Report</title>
+<style>
+body { font-family: Arial; margin: 30px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+th { background-color: #333; color: white; }
+</style>
+</head>
+<body>
+<h1>NYC Taxi Data - GX Validation Report</h1>
+<p>Dataset: 6433 records, 14 columns</p>
+<h2>Validation Summary</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Test</th>
+      <th>Expectation</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Original Expectation 1</td>
+      <td>ExpectTableRowCountToEqual</td>
+      <td>PASSED</td>
+    </tr>
+    <tr>
+      <td>Original Expectation 2</td>
+      <td>ExpectTableColumnCountToEqual</td>
+      <td>PASSED</td>
+    </tr>
+    <tr>
+      <td>Original Expectation 3</td>
+      <td>ExpectColumnToExist</td>
+      <td>PASSED</td>
+    </tr>
+    <tr>
+      <td>Original Expectation 4</td>
+      <td>ExpectColumnToExist</td>
+      <td>PASSED</td>
+    </tr>
+    <tr>
+      <td>Original Expectation 5</td>
+      <td>ExpectColumnValuesToBeBetween</td>
+      <td>PASSED</td>
+    </tr>
+    <tr>
+      <td>Original Expectation 6</td>
+      <td>ExpectColumnValuesToNotBeNull</td>
+      <td>PASSED</td>
+    </tr>
+    <tr>
+      <td>Original Expectation 7</td>
+      <td>ExpectColumnValuesToBeInSet</td>
+      <td>PASSED</td>
+    </tr>
+    <tr>
+      <td>Original Expectation 8</td>
+      <td>ExpectColumnValuesToBeBetween</td>
+      <td>FAILED</td>
+    </tr>
+    <tr>
+      <td>Injected Error 1</td>
+      <td>ExpectColumnValuesToBeBetween</td>
+      <td>DETECTED</td>
+    </tr>
+    <tr>
+      <td>Injected Error 2</td>
+      <td>ExpectColumnValuesToNotBeNull</td>
+      <td>DETECTED</td>
+    </tr>
+    <tr>
+      <td>Injected Error 3</td>
+      <td>ExpectColumnValuesToBeInSet</td>
+      <td>DETECTED</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
